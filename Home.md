@@ -1,4 +1,4 @@
-![f](https://prnt.sc/YPi3W0iPisO1)Welcome to the QRun wiki!
+Welcome to the QRun wiki!
 App created by:
 
 QRUN
