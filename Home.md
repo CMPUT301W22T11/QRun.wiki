@@ -13,17 +13,29 @@ App created by:
 
 
 Contents
+
 Pages
+
 1.1. Login/signup page
+
 1.1.1 Login
+
 1.1.2 Signup
+
 1.2. Main Menu
+
 1.2.1. Dropdown bar
+
 1.2.2. Socials
+
 1.2.3.  Collection
+
 1.2.4.  Profile
+
 1.3. Camera Button
+
 1.4. Map button
+
 
 
 1.Pages
