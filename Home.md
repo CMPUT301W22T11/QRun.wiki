@@ -1,10 +1,6 @@
 Welcome to the QRun wiki!
 
 App created by:
-
-QRUN
-User Manual
-App created by:
 - Le Minh Dang
 - Richard Lam
 - Tahiat Goni
