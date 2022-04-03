@@ -1,5 +1,6 @@
-Welcome to the QRun wiki!
+QRUN
 
+Created by:
 App created by:
 - Le Minh Dang
 - Richard Lam
@@ -10,12 +11,8 @@ App created by:
 - Zi Xue Lim
 
 
-
-
 Contents
-
-Pages
-
+1.Pages
 1.1. Login/signup page
 
 1.1.1 Login
@@ -32,9 +29,17 @@ Pages
 
 1.2.4.  Profile
 
+1.2.5. Admin
+
+1.2.6. Logout
+
 1.3. Camera Button
 
 1.4. Map button
+
+1.5. Admin privileges 
+
+	
 
 
 
@@ -73,6 +78,17 @@ Under collection, the user can see the previously scanned QR codes. Users can al
 
 Users can also view their own profile and stats by clicking on profile. Other users can also scan the QR code to get information about the user. 
 
+1.2.5. Admin privileges
+
+Those with admin privileges can see an extra tab under the drop down menu called admin where the admin can change the compression rate so that the user can control the size of images uploaded to the firebase.
+
+
+1.2.6. Logout
+
+Pressing this will logout the user and return to the main screen
+
+
+
 1.3 Camera button
 
 If the user presses the camera button on the main menu, the user can start scanning QR codes and adding it to their profile by clicking the add button. The user can then scan QR codes and once scanned, will be prompted to add a location. The user can then take a picture of the location they found the QR code and the picture will be saved to the database. 
@@ -80,4 +96,5 @@ If the user presses the camera button on the main menu, the user can start scann
 1.4 Map
 
 The user can also press on the maps button on the main menu screen where they can see other QR codes on a map. The user will also have the option to sort the QR by distance to see which QR codes are located closest to them.
+
 
